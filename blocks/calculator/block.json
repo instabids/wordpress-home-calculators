@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "instabids/home-calculator",
+	"version": "1.0.0",
+	"title": "Home Project Calculator (InstaBids)",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Embed any of 104 interactive home project calculators and homeowner reference tools in a sandboxed iframe. No account or API key required.",
+	"keywords": [
+		"calculator",
+		"home improvement",
+		"remodel",
+		"roofing",
+		"hvac",
+		"concrete",
+		"paint"
+	],
+	"textdomain": "instabids-home-calculators",
+	"editorScript": "instabids-home-calculators-editor",
+	"editorStyle": "instabids-home-calculators-editor-style",
+	"viewScript": "instabids-home-calculators-view",
+	"style": "instabids-home-calculators-style",
+	"render": "file:./render.php",
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"attributes": {
+		"slug": {
+			"type": "string",
+			"default": "paint"
+		},
+		"maxWidth": {
+			"type": "number",
+			"default": 720
+		},
+		"credit": {
+			"type": "boolean",
+			"default": false
+		}
+	}
+}

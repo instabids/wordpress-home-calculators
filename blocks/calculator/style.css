@@ -1,0 +1,28 @@
+.instabids-calc-embed {
+	margin: 1.25rem 0;
+}
+
+.instabids-calc-frame-wrap {
+	width: 100%;
+}
+
+.instabids-calc-iframe {
+	display: block;
+	width: 100%;
+	min-height: 280px;
+	border: 1px solid #cbd5e1;
+	border-radius: 12px;
+	background: #ffffff;
+}
+
+.instabids-calc-credit {
+	margin: 6px 2px 0;
+	font-size: 12px;
+	line-height: 1.45;
+	color: #52525b;
+}
+
+.instabids-calc-credit a {
+	color: inherit;
+	text-decoration: underline;
+}

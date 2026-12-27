@@ -1,0 +1,27 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/?pagename=calculators-demo",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "wordpress.org/plugins",
+				"slug": "instabids-home-calculators"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require_once '/wordpress/wp-load.php'; $content = \"<!-- wp:paragraph --><p>Live preview of three flagship interactive tools bundled in Home Project Calculators &amp; Remodel Tools – InstaBids (credit off by default, sandboxed iframes, zero API key required).</p><!-- /wp:paragraph -->\\n\\n<!-- wp:heading --><h2>1. Paint Coverage Calculator</h2><!-- /wp:heading -->\\n<!-- wp:instabids/home-calculator {\\\"slug\\\":\\\"paint\\\",\\\"maxWidth\\\":720,\\\"credit\\\":false} /-->\\n\\n<!-- wp:heading --><h2>2. HVAC BTU Sizing Calculator</h2><!-- /wp:heading -->\\n<!-- wp:instabids/home-calculator {\\\"slug\\\":\\\"btu-hvac-sizing\\\",\\\"maxWidth\\\":720,\\\"credit\\\":false} /-->\\n\\n<!-- wp:heading --><h2>3. Contractor Deposit Limits by State</h2><!-- /wp:heading -->\\n<!-- wp:instabids/home-calculator {\\\"slug\\\":\\\"deposit-limits\\\",\\\"maxWidth\\\":720,\\\"credit\\\":false} /-->\"; wp_insert_post( array( 'post_title' => 'Home Project Calculators Demo', 'post_name' => 'calculators-demo', 'post_status' => 'publish', 'post_type' => 'page', 'post_content' => $content ) );"
+		}
+	]
+}

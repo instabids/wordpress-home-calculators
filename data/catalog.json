@@ -1,0 +1,2962 @@
+{
+  "schema_version": 2,
+  "generated_from_commit": "9c158873d92f",
+  "origin": "https://instabids.ai",
+  "embed_base_url": "https://instabids.ai/us/embed",
+  "dataset_csv_url": "https://instabids.ai/us/calculators/data.csv",
+  "data_verified_at": "2026-12-26",
+  "primary_sources": [
+    "NRCA Roofing Manual & IRC Chapter 9",
+    "ACCA Manual J, ASHRAE Fundamentals & U.S. DOE Energy Saver",
+    "ACI 318 Concrete & ASTM C94 / C90 Masonry Standards",
+    "MPI Painting Manual & Gypsum Association GA-216",
+    "TCNA Tile Handbook & NWFA Flooring Guidelines",
+    "National Electrical Code (NFPA 70) & NREL PVWatts",
+    "IPC / UPC Plumbing Code & U.S. DOE Water Heating Guides",
+    "AWC DCA 6 Prescriptive Deck Guide & IRC Exterior Standards",
+    "Published U.S. State Contractor & Mechanics Lien Statutes"
+  ],
+  "counts": {
+    "total_calculators": 165,
+    "live_calculator_embeds": 97,
+    "live_reference_embeds": 7,
+    "total_live_embeds": 104
+  },
+  "categories": [
+    "Roofing",
+    "HVAC & Energy",
+    "Concrete & Masonry",
+    "Paint & Finishes",
+    "Flooring & Tile",
+    "Electrical & Solar",
+    "Plumbing & Water",
+    "Outdoor/Decks/Fences",
+    "Homeowner Laws"
+  ],
+  "widgets": [
+    {
+      "slug": "concrete",
+      "name": "Concrete",
+      "title": "Concrete Calculator — Cubic Yards, Bags & Slab",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/concrete",
+      "canonical_path": "/us/calculators/concrete",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "square-footage",
+      "name": "Square Footage",
+      "title": "Square Footage Calculator — Rooms, Shapes & Waste",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/square-footage",
+      "canonical_path": "/us/calculators/square-footage",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "paint",
+      "name": "Paint",
+      "title": "Paint Calculator — Wall & Ceiling Gallons + Primer",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/paint",
+      "canonical_path": "/us/calculators/paint",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "deck-boards",
+      "name": "Deck Boards",
+      "title": "Deck Board Calculator — Boards, Joists & Fasteners",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/deck-boards",
+      "canonical_path": "/us/calculators/deck-boards",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "btu-hvac-sizing",
+      "name": "BTU / HVAC Sizing",
+      "title": "BTU Calculator — Cooling Tonnage & Heating Load",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/btu-hvac-sizing",
+      "canonical_path": "/us/calculators/btu-hvac-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "roof-squares",
+      "name": "Roof Squares",
+      "title": "Roof Squares Calculator (Pitch & Tear-Off Scope)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/roof-squares",
+      "canonical_path": "/us/calculators/roof-squares",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "fence-materials",
+      "name": "Fence Materials",
+      "title": "Fence Materials Calculator (Posts, Rails & Pickets)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/fence-materials",
+      "canonical_path": "/us/calculators/fence-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "mulch",
+      "name": "Mulch",
+      "title": "Mulch Calculator (Cubic Yards, Bags & Bed Depth)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/mulch",
+      "canonical_path": "/us/calculators/mulch",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "drywall",
+      "name": "Drywall",
+      "title": "Drywall Calculator (Sheets, Compound, Tape & Screws)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/drywall",
+      "canonical_path": "/us/calculators/drywall",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "gravel",
+      "name": "Gravel, Sand & Topsoil",
+      "title": "Gravel Calculator (Cubic Yards, Tons & Compaction)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/gravel",
+      "canonical_path": "/us/calculators/gravel",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "water-heater-sizing",
+      "name": "Water Heater Sizing",
+      "title": "Water Heater Size Calculator (FHR & Tankless GPM)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/water-heater-sizing",
+      "canonical_path": "/us/calculators/water-heater-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "electrical-panel-load",
+      "name": "Electrical Panel Load",
+      "title": "Electrical Panel Load Calculator (NEC 220.82 Amps)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/electrical-panel-load",
+      "canonical_path": "/us/calculators/electrical-panel-load",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "attic-insulation-sizing",
+      "name": "Attic Insulation Sizing",
+      "title": "Attic Insulation Calculator (2021 IECC R-Value)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/attic-insulation-sizing",
+      "canonical_path": "/us/calculators/attic-insulation-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "siding-materials",
+      "name": "Siding Materials",
+      "title": "Siding Calculator (Squares, Planks, Housewrap & Trim)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/siding-materials",
+      "canonical_path": "/us/calculators/siding-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "tile-grout-mortar",
+      "name": "Tile, Mortar & Grout",
+      "title": "Tile & Grout Calculator (Boxes, Bags & Backer Board)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/tile-grout-mortar",
+      "canonical_path": "/us/calculators/tile-grout-mortar",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "tank-volume",
+      "name": "Tank Volume",
+      "title": "Tank Volume Calculator (Gallons, Fill & Weight)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/tank-volume",
+      "canonical_path": "/us/calculators/tank-volume",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "feet-and-inches",
+      "name": "Feet & Inches",
+      "title": "Feet and Inches Calculator (Fractions & Cut Lists)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/feet-and-inches",
+      "canonical_path": "/us/calculators/feet-and-inches",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "cubic-feet",
+      "name": "Cubic Feet",
+      "title": "Cubic Feet Calculator (Mixed Units & Cubic Yards)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/cubic-feet",
+      "canonical_path": "/us/calculators/cubic-feet",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "board-foot",
+      "name": "Board Foot",
+      "title": "Board Foot Calculator (Lumber Tally, Waste & Weight)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/board-foot",
+      "canonical_path": "/us/calculators/board-foot",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "pipe-volume",
+      "name": "Pipe Volume",
+      "title": "Pipe Volume Calculator (Gallons, Purge & Velocity)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/pipe-volume",
+      "canonical_path": "/us/calculators/pipe-volume",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "cubic-yard",
+      "name": "Cubic Yard",
+      "title": "Cubic Yard Calculator (Volume, Bags & Bulk Delivery)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/cubic-yard",
+      "canonical_path": "/us/calculators/cubic-yard",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "sonotube-concrete",
+      "name": "Sonotube & Concrete Piers",
+      "title": "Sonotube Concrete Calculator (Yards & Bell Base)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/sonotube-concrete",
+      "canonical_path": "/us/calculators/sonotube-concrete",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "wheelchair-ramp-slope",
+      "name": "Wheelchair Ramp Slope",
+      "title": "Wheelchair Ramp Slope Calculator (ADA 1:12)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/wheelchair-ramp-slope",
+      "canonical_path": "/us/calculators/wheelchair-ramp-slope",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "cfm-airflow",
+      "name": "CFM & HVAC Airflow",
+      "title": "CFM Airflow Calculator (Room ACH, Hood & Ducts)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/cfm-airflow",
+      "canonical_path": "/us/calculators/cfm-airflow",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "asphalt",
+      "name": "Asphalt Driveway Tonnage Calculator",
+      "title": "Asphalt Calculator (Driveway Tons & Base Stone)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/asphalt",
+      "canonical_path": "/us/calculators/asphalt",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "artificial-turf",
+      "name": "Artificial Turf & Base",
+      "title": "Artificial Turf Calculator (15-Ft Rolls & Infill)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/artificial-turf",
+      "canonical_path": "/us/calculators/artificial-turf",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "dehumidifier-sizing",
+      "name": "Dehumidifier Sizing",
+      "title": "Dehumidifier Sizing Calculator (DOE 2019 Pints/Day)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/dehumidifier-sizing",
+      "canonical_path": "/us/calculators/dehumidifier-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "epoxy-garage-floor",
+      "name": "Epoxy Garage Floor",
+      "title": "Epoxy Garage Floor Calculator (Gallons & Flake)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/epoxy-garage-floor",
+      "canonical_path": "/us/calculators/epoxy-garage-floor",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "water-softener-sizing",
+      "name": "Water Softener Sizing",
+      "title": "Water Softener Sizing Calculator (Grains & Resin)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/water-softener-sizing",
+      "canonical_path": "/us/calculators/water-softener-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "tree-removal-weight",
+      "name": "Tree Weight & Drop Zone",
+      "title": "Tree Weight Calculator",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/tree-removal-weight",
+      "canonical_path": "/us/calculators/tree-removal-weight",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "roof-pitch",
+      "name": "Roof Pitch & Rafter",
+      "title": "Roof Pitch Calculator (X:12 Ratio, Angle & Rafters)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/roof-pitch",
+      "canonical_path": "/us/calculators/roof-pitch",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "carpet",
+      "name": "Carpet & Broadloom Roll",
+      "title": "Carpet Calculator (Sq Yards, 12/15-Ft Rolls & Pad)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/carpet",
+      "canonical_path": "/us/calculators/carpet",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "grass-seed",
+      "name": "Grass Seed & Lawn",
+      "title": "Grass Seed Calculator (Pounds, Bags & Fertilizer)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/grass-seed",
+      "canonical_path": "/us/calculators/grass-seed",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "backsplash-tile",
+      "name": "Backsplash Tile",
+      "title": "Backsplash Tile Calculator (Boxes, Grout & Trim)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/backsplash-tile",
+      "canonical_path": "/us/calculators/backsplash-tile",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "hardwood-flooring",
+      "name": "Hardwood Flooring",
+      "title": "Hardwood Flooring Calculator (Cartons, Cleats & Glue)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/hardwood-flooring",
+      "canonical_path": "/us/calculators/hardwood-flooring",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "laminate-flooring",
+      "name": "Laminate Flooring",
+      "title": "Laminate Flooring Calculator (Cartons & Trim)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/laminate-flooring",
+      "canonical_path": "/us/calculators/laminate-flooring",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "vinyl-fence",
+      "name": "Vinyl Fence",
+      "title": "Vinyl Fence Calculator (Panels, 5×5 Posts & Gates)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/vinyl-fence",
+      "canonical_path": "/us/calculators/vinyl-fence",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "gutter-guards",
+      "name": "Gutter Guards",
+      "title": "Gutter Guards Calculator (Sections, Miters & Caps)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/gutter-guards",
+      "canonical_path": "/us/calculators/gutter-guards",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "hardwood-refinishing",
+      "name": "Hardwood Refinishing",
+      "title": "Hardwood Refinishing Calculator (Stain & Poly)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/hardwood-refinishing",
+      "canonical_path": "/us/calculators/hardwood-refinishing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "caulk-and-sealant",
+      "name": "Caulk & Sealant",
+      "title": "Caulk Calculator (10.1-oz & 28-oz Tubes & Backer Rod)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/caulk-and-sealant",
+      "canonical_path": "/us/calculators/caulk-and-sealant",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "aluminum-fence",
+      "name": "Aluminum Fence",
+      "title": "Aluminum Fence Calculator (6-ft Panels & Gates)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/aluminum-fence",
+      "canonical_path": "/us/calculators/aluminum-fence",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "kitchen-cabinets",
+      "name": "Kitchen Cabinets",
+      "title": "Kitchen Cabinet Calculator (Boxes, Hardware & Scope)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/kitchen-cabinets",
+      "canonical_path": "/us/calculators/kitchen-cabinets",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "shed-foundation",
+      "name": "Shed Foundation",
+      "title": "Shed Foundation Calculator (Stone, Timbers & Deck)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/shed-foundation",
+      "canonical_path": "/us/calculators/shed-foundation",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "solar-battery-sizing",
+      "name": "Solar Battery Sizing",
+      "title": "Solar Battery Size Calculator (kWh, Modules & Scope)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/solar-battery-sizing",
+      "canonical_path": "/us/calculators/solar-battery-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "radiant-floor-heating",
+      "name": "Radiant Floor Heating",
+      "title": "Radiant Floor Heating Calculator (PEX & Watts)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/radiant-floor-heating",
+      "canonical_path": "/us/calculators/radiant-floor-heating",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "railing-baluster",
+      "name": "Railing & Baluster",
+      "title": "Railing & Baluster Spacing Calculator (IRC < 4-in Gap)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/railing-baluster",
+      "canonical_path": "/us/calculators/railing-baluster",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "bathroom-exhaust-fan",
+      "name": "Bathroom Exhaust Fan",
+      "title": "Bathroom Exhaust Fan Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/bathroom-exhaust-fan",
+      "canonical_path": "/us/calculators/bathroom-exhaust-fan",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "pool-pump-sizing",
+      "name": "Pool Pump Sizing",
+      "title": "Pool Pump Sizing Calculator (GPM, Turnover & Pump HP)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/pool-pump-sizing",
+      "canonical_path": "/us/calculators/pool-pump-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "countertop-square-footage",
+      "name": "Countertop Square Footage",
+      "title": "Countertop Sq Ft Calculator (Quartz, Granite)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/countertop-square-footage",
+      "canonical_path": "/us/calculators/countertop-square-footage",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "pool-heater-sizing",
+      "name": "Pool Heater Sizing",
+      "title": "Pool Heater Size Calculator (BTU, Heat Pump & Gas)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/pool-heater-sizing",
+      "canonical_path": "/us/calculators/pool-heater-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "well-pump-sizing",
+      "name": "Well Pump Sizing",
+      "title": "Well Pump Sizing Calculator (GPM, TDH & Pump HP)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/well-pump-sizing",
+      "canonical_path": "/us/calculators/well-pump-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "heated-driveway-sizing",
+      "name": "Heated Driveway Sizing",
+      "title": "Heated Driveway Calculator (Watts, Amps & PEX Loops)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/heated-driveway-sizing",
+      "canonical_path": "/us/calculators/heated-driveway-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "crawlspace-insulation-sizing",
+      "name": "Crawlspace Insulation",
+      "title": "Crawlspace Insulation Calculator (IECC R-Value)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/crawlspace-insulation-sizing",
+      "canonical_path": "/us/calculators/crawlspace-insulation-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "hot-tub-electrical-pad-sizing",
+      "name": "Hot Tub Electrical & Pad",
+      "title": "Hot Tub Electrical Calculator (GFCI, PSF)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/hot-tub-electrical-pad-sizing",
+      "canonical_path": "/us/calculators/hot-tub-electrical-pad-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "geothermal-loop-sizing",
+      "name": "Geothermal Loop Sizing",
+      "title": "Geothermal Loop Sizing Calculator (Borehole & Trench)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/geothermal-loop-sizing",
+      "canonical_path": "/us/calculators/geothermal-loop-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "pool-fence-barrier-sizing",
+      "name": "Pool Fence Barrier",
+      "title": "Pool Fence Barrier Calculator (ISPSC 305)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/pool-fence-barrier-sizing",
+      "canonical_path": "/us/calculators/pool-fence-barrier-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "chimney-liner-sizing",
+      "name": "Chimney Liner Sizing",
+      "title": "Chimney Liner Size Calculator (NFPA 211 Diameter)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/chimney-liner-sizing",
+      "canonical_path": "/us/calculators/chimney-liner-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "skylight-daylight-sizing",
+      "name": "Skylight Daylight Sizing",
+      "title": "Skylight Sizing & Daylight Ratio Calculator (IRC R303, IECC)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/skylight-daylight-sizing",
+      "canonical_path": "/us/calculators/skylight-daylight-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "heat-pump-water-heater-sizing",
+      "name": "Heat Pump Water Heater",
+      "title": "Heat Pump Water Heater Calculator (FHR)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/heat-pump-water-heater-sizing",
+      "canonical_path": "/us/calculators/heat-pump-water-heater-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "soundproofing-stc-materials",
+      "name": "Soundproofing Materials",
+      "title": "Soundproofing Materials Calculator (STC & Drywall)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/soundproofing-stc-materials",
+      "canonical_path": "/us/calculators/soundproofing-stc-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "impact-window-wind-load-sizing",
+      "name": "Impact Window Sizing",
+      "title": "Impact Window Sizing Calculator (DP Rating, Area)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/impact-window-wind-load-sizing",
+      "canonical_path": "/us/calculators/impact-window-wind-load-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "powered-attic-fan-sizing",
+      "name": "Powered Attic Fan",
+      "title": "Powered Attic Fan Calculator (HVI CFM, NFVA)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/powered-attic-fan-sizing",
+      "canonical_path": "/us/calculators/powered-attic-fan-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "outdoor-kitchen-layout-sizing",
+      "name": "Outdoor Kitchen Island",
+      "title": "Outdoor Kitchen Calculator (CMU, Studs)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/outdoor-kitchen-layout-sizing",
+      "canonical_path": "/us/calculators/outdoor-kitchen-layout-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "transfer-switch-circuit-sizing",
+      "name": "Transfer Switch Sizing",
+      "title": "Transfer Switch Size Calculator (30A, 50A)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/transfer-switch-circuit-sizing",
+      "canonical_path": "/us/calculators/transfer-switch-circuit-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "sunroom-enclosure-sizing",
+      "name": "Sunroom Enclosure",
+      "title": "Sunroom & Screen Porch Framing & Glazing Calculator (IRC)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/sunroom-enclosure-sizing",
+      "canonical_path": "/us/calculators/sunroom-enclosure-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "gas-fireplace-insert-sizing",
+      "name": "Gas Fireplace Insert",
+      "title": "Gas Fireplace BTU Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/gas-fireplace-insert-sizing",
+      "canonical_path": "/us/calculators/gas-fireplace-insert-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "radon-mitigation-fan-sizing",
+      "name": "Radon Mitigation Sizing",
+      "title": "Radon Fan Sizing Calculator (EPA)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/radon-mitigation-fan-sizing",
+      "canonical_path": "/us/calculators/radon-mitigation-fan-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "custom-closet-shelving-sizing",
+      "name": "Custom Closet Storage",
+      "title": "Custom Closet Shelving Calculator (Walk-In)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/custom-closet-shelving-sizing",
+      "canonical_path": "/us/calculators/custom-closet-shelving-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "tub-to-shower-conversion-sizing",
+      "name": "Tub-to-Shower Conversion",
+      "title": "Tub-to-Shower Conversion Calculator",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/tub-to-shower-conversion-sizing",
+      "canonical_path": "/us/calculators/tub-to-shower-conversion-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "frameless-shower-glass-sizing",
+      "name": "Frameless Shower Glass",
+      "title": "Frameless Shower Glass Calculator",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/frameless-shower-glass-sizing",
+      "canonical_path": "/us/calculators/frameless-shower-glass-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "hurricane-shutter-panel-sizing",
+      "name": "Hurricane Shutters",
+      "title": "Hurricane Shutter Calculator (ASTM)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/hurricane-shutter-panel-sizing",
+      "canonical_path": "/us/calculators/hurricane-shutter-panel-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "pool-deck-resurfacing-materials",
+      "name": "Pool Deck Resurfacing",
+      "title": "Pool Deck Resurfacing Calculator",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/pool-deck-resurfacing-materials",
+      "canonical_path": "/us/calculators/pool-deck-resurfacing-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "ptac-unit-btu-sizing",
+      "name": "PTAC Unit Sizing",
+      "title": "PTAC BTU Sizing Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/ptac-unit-btu-sizing",
+      "canonical_path": "/us/calculators/ptac-unit-btu-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "gas-line-pipe-sizing",
+      "name": "Gas Line Pipe Sizing",
+      "title": "Gas Line Pipe Sizing Calculator (NFPA 54 BTU)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/gas-line-pipe-sizing",
+      "canonical_path": "/us/calculators/gas-line-pipe-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "whole-house-water-filter-sizing",
+      "name": "Whole-House Water Filter",
+      "title": "Whole-House Water Filter Calculator (GPM)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/whole-house-water-filter-sizing",
+      "canonical_path": "/us/calculators/whole-house-water-filter-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "above-ground-pool-pad-sizing",
+      "name": "Above-Ground Pool Pad",
+      "title": "Above-Ground Pool Pad Calculator",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/above-ground-pool-pad-sizing",
+      "canonical_path": "/us/calculators/above-ground-pool-pad-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "pellet-stove-btu-vent-sizing",
+      "name": "Pellet Stove Sizing",
+      "title": "Pellet Stove BTU Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/pellet-stove-btu-vent-sizing",
+      "canonical_path": "/us/calculators/pellet-stove-btu-vent-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "home-ethernet-cat6-cable-sizing",
+      "name": "Home Ethernet Cat6 Wiring",
+      "title": "Home Cat6 Ethernet Cable Calculator",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/home-ethernet-cat6-cable-sizing",
+      "canonical_path": "/us/calculators/home-ethernet-cat6-cable-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "storm-shelter-safe-room-sizing",
+      "name": "Storm Shelter Safe Room",
+      "title": "Storm Shelter Sizing Calculator (FEMA P-320)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/storm-shelter-safe-room-sizing",
+      "canonical_path": "/us/calculators/storm-shelter-safe-room-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "front-stoop-steps-concrete-sizing",
+      "name": "Front Stoop & Steps",
+      "title": "Concrete Front Stoop & Entry Steps Calculator (IRC R311.7)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/front-stoop-steps-concrete-sizing",
+      "canonical_path": "/us/calculators/front-stoop-steps-concrete-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "whole-house-air-purifier-cfm-sizing",
+      "name": "Whole-House Air Purifier",
+      "title": "Whole-House Air Purifier Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/whole-house-air-purifier-cfm-sizing",
+      "canonical_path": "/us/calculators/whole-house-air-purifier-cfm-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "main-water-line-pipe-sizing",
+      "name": "Main Water Service Line",
+      "title": "Main Water Line Sizing Calculator (IPC)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/main-water-line-pipe-sizing",
+      "canonical_path": "/us/calculators/main-water-line-pipe-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "security-camera-nvr-storage-sizing",
+      "name": "Security Camera & NVR",
+      "title": "Security Camera Storage Calculator",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/security-camera-nvr-storage-sizing",
+      "canonical_path": "/us/calculators/security-camera-nvr-storage-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "paver-patio",
+      "name": "Paver Patio",
+      "title": "Paver Patio Calculator (Pavers, Base Gravel & Sand)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/paver-patio",
+      "canonical_path": "/us/calculators/paver-patio",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "retaining-wall",
+      "name": "Retaining Wall",
+      "title": "Retaining Wall Calculator (Blocks, #57 Stone & Cap)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/retaining-wall",
+      "canonical_path": "/us/calculators/retaining-wall",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "slope",
+      "name": "Slope & Grade",
+      "title": "Slope & Grade Calculator (%, Degrees, Ratio & Pitch)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/slope",
+      "canonical_path": "/us/calculators/slope",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "voltage-drop",
+      "name": "Voltage Drop & Wire Size",
+      "title": "Voltage Drop Calculator (NEC Ch 9 Table 8)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/voltage-drop",
+      "canonical_path": "/us/calculators/voltage-drop",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "generator-sizing",
+      "name": "Generator Sizing",
+      "title": "Generator Size Calculator (NEC Art 702)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/generator-sizing",
+      "canonical_path": "/us/calculators/generator-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "solar-sizing",
+      "name": "Solar Panel Sizing",
+      "title": "Solar Panel Size Calculator (kW DC & Panel Count)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/solar-sizing",
+      "canonical_path": "/us/calculators/solar-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "rafter-joist-span",
+      "name": "Rafter & Joist Span",
+      "title": "Rafter Length & Floor Joist Span Calculator (AWC NDS / IRC)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/rafter-joist-span",
+      "canonical_path": "/us/calculators/rafter-joist-span",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "stair-stringer",
+      "name": "Stair Stringer",
+      "title": "Stair Stringer Calculator (1/16 in Rise & Run)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/stair-stringer",
+      "canonical_path": "/us/calculators/stair-stringer",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "gutter-downspout",
+      "name": "Gutter & Downspout",
+      "title": "Gutter & Downspout Calculator (5-in vs 6-in GPM)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/gutter-downspout",
+      "canonical_path": "/us/calculators/gutter-downspout",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "pool-volume",
+      "name": "Pool Volume & Pump Sizing Calculator",
+      "title": "Pool Volume Calculator (Gallons, GPM & Filter)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/pool-volume",
+      "canonical_path": "/us/calculators/pool-volume",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "brick-block",
+      "name": "Brick, CMU Block & Mortar Calculator",
+      "title": "Brick & Block Calculator (Brick, CMU, Mortar & Grout)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/brick-block",
+      "canonical_path": "/us/calculators/brick-block",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "wallpaper",
+      "name": "Wallpaper Roll & Pattern Repeat Calculator",
+      "title": "Wallpaper Calculator (Rolls, Repeat & Primer)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/wallpaper",
+      "canonical_path": "/us/calculators/wallpaper",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "egress-window",
+      "name": "Egress Window Size & Window Well Calculator",
+      "title": "Egress Window Size Calculator (IRC R310 Opening, Well & Dig CY)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/egress-window",
+      "canonical_path": "/us/calculators/egress-window",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "stud-framing",
+      "name": "Wall Studs & Framing",
+      "title": "Wall Stud Framing Calculator (16\\",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/stud-framing",
+      "canonical_path": "/us/calculators/stud-framing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "flooring-materials",
+      "name": "Flooring & Carpet Rolls",
+      "title": "Flooring Calculator (LVP, Wood, 12'/15')",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/flooring-materials",
+      "canonical_path": "/us/calculators/flooring-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "ac-tonnage",
+      "name": "AC Tonnage & Mini-Split",
+      "title": "AC Tonnage Calculator (Central Tons, BTU & CFM)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/ac-tonnage",
+      "canonical_path": "/us/calculators/ac-tonnage",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "furnace-sizing",
+      "name": "Furnace BTU & AFUE Sizing",
+      "title": "Furnace Size Calculator (AFUE, Altitude & Vent)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/furnace-sizing",
+      "canonical_path": "/us/calculators/furnace-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "rebar",
+      "name": "Rebar Grid & Footing Steel",
+      "title": "Rebar Calculator (Slab Grid, Footings & 40d Splices)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/rebar",
+      "canonical_path": "/us/calculators/rebar",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "metal-roof",
+      "name": "Metal Roof Panels & Trim",
+      "title": "Metal Roof Calculator (Panels, Cut Length & Trim)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/metal-roof",
+      "canonical_path": "/us/calculators/metal-roof",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "irrigation-water-usage",
+      "name": "Irrigation Zones & Water Flow",
+      "title": "Lawn Irrigation Calculator (Zones & GPM)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/irrigation-water-usage",
+      "canonical_path": "/us/calculators/irrigation-water-usage",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "heat-pump-sizing",
+      "name": "Heat Pump & Aux Strip Sizing",
+      "title": "Heat Pump Size Calculator (Tonnage & Aux Strip kW)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/heat-pump-sizing",
+      "canonical_path": "/us/calculators/heat-pump-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "tankless-water-heater",
+      "name": "Tankless Water Heater Sizing",
+      "title": "Tankless Water Heater Calculator (GPM & BTU)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/tankless-water-heater",
+      "canonical_path": "/us/calculators/tankless-water-heater",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "garage-door-sizing",
+      "name": "Garage Door Sizing & Clearance",
+      "title": "Garage Door Size Calculator (Opening & Headroom)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/garage-door-sizing",
+      "canonical_path": "/us/calculators/garage-door-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "kitchen-countertop",
+      "name": "Kitchen Countertop & Backsplash",
+      "title": "Kitchen Countertop Calculator",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/kitchen-countertop",
+      "canonical_path": "/us/calculators/kitchen-countertop",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "bathroom-layout",
+      "name": "Bathroom Clearances & Layout",
+      "title": "Bathroom Clearance, Waterproofing & Vanity Calculator (IRC)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/bathroom-layout",
+      "canonical_path": "/us/calculators/bathroom-layout",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "sewer-line-slope",
+      "name": "Sewer Line Slope & Trench",
+      "title": "Sewer Line Slope, Drop & Trench Calculator (IRC P3005)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/sewer-line-slope",
+      "canonical_path": "/us/calculators/sewer-line-slope",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "attic-ventilation",
+      "name": "Attic Ventilation & NFVA",
+      "title": "Attic Ventilation Calculator (IRC R806.2 Ridge & Soffit)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/attic-ventilation",
+      "canonical_path": "/us/calculators/attic-ventilation",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "sump-pump-sizing",
+      "name": "Sump Pump Sizing",
+      "title": "Sump Pump Sizing Calculator (HP, TDH & Backup)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/sump-pump-sizing",
+      "canonical_path": "/us/calculators/sump-pump-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "sod",
+      "name": "Sod & Topsoil Prep",
+      "title": "Sod Calculator (Pallets, Rolls, Weight & Topsoil)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/sod",
+      "canonical_path": "/us/calculators/sod",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "french-drain",
+      "name": "French Drain & Stone",
+      "title": "French Drain Calculator (#57 Stone, Pipe & Slope)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/french-drain",
+      "canonical_path": "/us/calculators/french-drain",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "soffit-fascia",
+      "name": "Soffit & Fascia",
+      "title": "Soffit & Fascia Calculator (Panels & Trim Coil)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/soffit-fascia",
+      "canonical_path": "/us/calculators/soffit-fascia",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "mini-split-sizing",
+      "name": "Mini-Split Multi-Zone",
+      "title": "Mini-Split Size Calculator (Multi-Zone BTU & Tons)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/mini-split-sizing",
+      "canonical_path": "/us/calculators/mini-split-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "recessed-lighting",
+      "name": "Recessed Lighting",
+      "title": "Recessed Lighting Calculator (Grid, Lumens & Dimmer)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/recessed-lighting",
+      "canonical_path": "/us/calculators/recessed-lighting",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "crown-molding-trim",
+      "name": "Crown Molding & Trim",
+      "title": "Crown Molding & Trim Calculator (Sticks & Caulk)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/crown-molding-trim",
+      "canonical_path": "/us/calculators/crown-molding-trim",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "stucco",
+      "name": "Stucco & Lath",
+      "title": "Stucco Calculator (Base Coat, Finish & Metal Lath)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/stucco",
+      "canonical_path": "/us/calculators/stucco",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "driveway-sealcoating",
+      "name": "Driveway Sealcoating",
+      "title": "Driveway Sealcoating Calculator (Pails & Crack Fill)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/driveway-sealcoating",
+      "canonical_path": "/us/calculators/driveway-sealcoating",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "ceiling-fan-sizing",
+      "name": "Ceiling Fan Sizing",
+      "title": "Ceiling Fan Size Calculator (ENERGY STAR)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/ceiling-fan-sizing",
+      "canonical_path": "/us/calculators/ceiling-fan-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "spray-foam-insulation",
+      "name": "Spray Foam Insulation",
+      "title": "Spray Foam Insulation Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/spray-foam-insulation",
+      "canonical_path": "/us/calculators/spray-foam-insulation",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "crawl-space-encapsulation",
+      "name": "Crawl Space Encapsulation",
+      "title": "Crawl Space Encapsulation Calculator",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/crawl-space-encapsulation",
+      "canonical_path": "/us/calculators/crawl-space-encapsulation",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "exterior-paint",
+      "name": "Exterior House Paint",
+      "title": "Exterior House Paint Calculator (Siding & Trim)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/exterior-paint",
+      "canonical_path": "/us/calculators/exterior-paint",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "deck-stain",
+      "name": "Deck Stain",
+      "title": "Deck Stain Calculator (Boards, Railings & Coats)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/deck-stain",
+      "canonical_path": "/us/calculators/deck-stain",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "chain-link-fence",
+      "name": "Chain Link Fence",
+      "title": "Chain Link Fence Calculator (50-Ft Rolls & Posts)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/chain-link-fence",
+      "canonical_path": "/us/calculators/chain-link-fence",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "vinyl-siding",
+      "name": "Vinyl Siding",
+      "title": "Vinyl Siding Calculator (Squares, Panels & Trim)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/vinyl-siding",
+      "canonical_path": "/us/calculators/vinyl-siding",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "shower-tile",
+      "name": "Shower Tile",
+      "title": "Shower Tile Calculator (Walls, Mosaic & Membrane)",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/shower-tile",
+      "canonical_path": "/us/calculators/shower-tile",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "cabinet-paint",
+      "name": "Cabinet Paint",
+      "title": "Cabinet Paint Calculator (Primer & Enamel Quarts)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/cabinet-paint",
+      "canonical_path": "/us/calculators/cabinet-paint",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "concrete-walkway",
+      "name": "Concrete Walkway",
+      "title": "Concrete Walkway Calculator (Cu Yd, Gravel & Joints)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/concrete-walkway",
+      "canonical_path": "/us/calculators/concrete-walkway",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "landscape-lighting",
+      "name": "Landscape Lighting",
+      "title": "Landscape Lighting Calculator (12V LED & AWG)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/landscape-lighting",
+      "canonical_path": "/us/calculators/landscape-lighting",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "fiber-cement-siding",
+      "name": "Fiber Cement Siding",
+      "title": "Fiber Cement Siding Calculator (12-Ft Planks)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/fiber-cement-siding",
+      "canonical_path": "/us/calculators/fiber-cement-siding",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "wood-fence",
+      "name": "Wood Fence",
+      "title": "Wood Fence Calculator (Pickets, 4x4 Posts & Rails)",
+      "category": "Outdoor/Decks/Fences",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/wood-fence",
+      "canonical_path": "/us/calculators/wood-fence",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "AWC DCA 6 Prescriptive Residential Wood Deck Construction Guide",
+        "IRC Exterior Guard, Framing & Landscape Coverage Standards"
+      ]
+    },
+    {
+      "slug": "stamped-concrete",
+      "name": "Stamped Concrete",
+      "title": "Stamped Concrete Calculator (Cu Yd & Hardener)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/stamped-concrete",
+      "canonical_path": "/us/calculators/stamped-concrete",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "basement-waterproofing",
+      "name": "Basement Waterproofing",
+      "title": "Basement Waterproofing Calculator (Pipe & Stone)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/basement-waterproofing",
+      "canonical_path": "/us/calculators/basement-waterproofing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "flat-roof",
+      "name": "Flat & Low-Slope Roof",
+      "title": "Flat Roof Calculator (TPO/EPDM Rolls & Polyiso)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/flat-roof",
+      "canonical_path": "/us/calculators/flat-roof",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "fence-stain",
+      "name": "Fence Stain",
+      "title": "Fence Stain Calculator (Gallons, Pails & Cleaner)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/fence-stain",
+      "canonical_path": "/us/calculators/fence-stain",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "roof-coating",
+      "name": "Roof Coating",
+      "title": "Roof Coating Calculator (Silicone/Acrylic Pails)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/roof-coating",
+      "canonical_path": "/us/calculators/roof-coating",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "concrete-sealer",
+      "name": "Concrete Sealer",
+      "title": "Concrete Sealer Calculator (Gallons, Pails & Cleaner)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/concrete-sealer",
+      "canonical_path": "/us/calculators/concrete-sealer",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "pool-resurfacing",
+      "name": "Pool Resurfacing",
+      "title": "Pool Resurfacing Calculator (Sq Ft & Plaster Bags)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/pool-resurfacing",
+      "canonical_path": "/us/calculators/pool-resurfacing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "tile-roof",
+      "name": "Tile Roof",
+      "title": "Tile Roof Calculator (Field Tiles, Caps & Dead Load)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/tile-roof",
+      "canonical_path": "/us/calculators/tile-roof",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "ev-charger-sizing",
+      "name": "EV Charger Size",
+      "title": "EV Charger Size Calculator (Breaker Amps & AWG)",
+      "category": "Electrical & Solar",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/ev-charger-sizing",
+      "canonical_path": "/us/calculators/ev-charger-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "National Electrical Code (NFPA 70 / NEC) Load & Feeder Tables",
+        "NREL PVWatts & DOE Home Electrification Sizing References"
+      ]
+    },
+    {
+      "slug": "septic-tank-sizing",
+      "name": "Septic Tank Size",
+      "title": "Septic Tank Size Calculator (Bedrooms & Drainfield)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/septic-tank-sizing",
+      "canonical_path": "/us/calculators/septic-tank-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "duct-sizing",
+      "name": "HVAC Duct Size",
+      "title": "HVAC Duct Size Calculator (CFM & Static Loss)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/duct-sizing",
+      "canonical_path": "/us/calculators/duct-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "basement-finishing-materials",
+      "name": "Basement Finishing",
+      "title": "Basement Finishing Calculator (Studs & Drywall)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/basement-finishing-materials",
+      "canonical_path": "/us/calculators/basement-finishing-materials",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "load-bearing-beam-sizing",
+      "name": "Load-Bearing Beam",
+      "title": "Load-Bearing Beam Calculator (Span & LVL Plies)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/load-bearing-beam-sizing",
+      "canonical_path": "/us/calculators/load-bearing-beam-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "kitchen-remodel-layout",
+      "name": "Kitchen Layout",
+      "title": "Kitchen Layout Calculator (NKBA Aisles & Circuits)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/kitchen-remodel-layout",
+      "canonical_path": "/us/calculators/kitchen-remodel-layout",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "adu-floor-plan-sizing",
+      "name": "ADU Floor Plan",
+      "title": "ADU Floor Plan Calculator (Sq Ft, Amps & HVAC)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/adu-floor-plan-sizing",
+      "canonical_path": "/us/calculators/adu-floor-plan-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "air-sealing-weatherstripping",
+      "name": "Air Sealing",
+      "title": "Air Sealing Calculator (Weatherstripping & Caulk)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/air-sealing-weatherstripping",
+      "canonical_path": "/us/calculators/air-sealing-weatherstripping",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "dryer-vent-duct-length",
+      "name": "Dryer Vent Length",
+      "title": "Dryer Vent Length Calculator (IRC M1502 Max Run & Elbow Deductions)",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/dryer-vent-duct-length",
+      "canonical_path": "/us/calculators/dryer-vent-duct-length",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "pond-volume-liner",
+      "name": "Pond Volume & Liner",
+      "title": "Pond Volume & Liner Calculator (45-Mil EPDM & GPH)",
+      "category": "Plumbing & Water",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/pond-volume-liner",
+      "canonical_path": "/us/calculators/pond-volume-liner",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "International Plumbing Code (IPC) / Uniform Plumbing Code (UPC)",
+        "U.S. DOE Water Heating & EPA Septic / Drainage Guidelines"
+      ]
+    },
+    {
+      "slug": "sliding-glass-door-sizing",
+      "name": "Sliding Glass Door",
+      "title": "Sliding Glass Door Calculator (Openings & Header)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/sliding-glass-door-sizing",
+      "canonical_path": "/us/calculators/sliding-glass-door-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "exterior-door-rough-opening",
+      "name": "Exterior Door Size",
+      "title": "Exterior Door Size Calculator (Rough Opening & Jamb)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/exterior-door-rough-opening",
+      "canonical_path": "/us/calculators/exterior-door-rough-opening",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "interior-door-rough-opening",
+      "name": "Interior Door Size",
+      "title": "Interior Door Size Calculator (Openings & Casing)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/interior-door-rough-opening",
+      "canonical_path": "/us/calculators/interior-door-rough-opening",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "plantation-shutter-sizing",
+      "name": "Plantation Shutters",
+      "title": "Plantation Shutter Calculator (Louvers & Panels)",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/plantation-shutter-sizing",
+      "canonical_path": "/us/calculators/plantation-shutter-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "window-blinds-curtain-sizing",
+      "name": "Curtain & Blinds",
+      "title": "Curtain & Blinds Calculator (Rod Width & Fullness)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/window-blinds-curtain-sizing",
+      "canonical_path": "/us/calculators/window-blinds-curtain-sizing",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "popcorn-ceiling-removal-skim",
+      "name": "Popcorn Ceiling",
+      "title": "Popcorn Ceiling Calculator (Sq Ft, Skim Compound, Primer & RRP)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/popcorn-ceiling-removal-skim",
+      "canonical_path": "/us/calculators/popcorn-ceiling-removal-skim",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "tuckpointing-mortar",
+      "name": "Tuckpointing Mortar",
+      "title": "Tuckpointing Mortar Calculator (Type N/O/S & Sand)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/tuckpointing-mortar",
+      "canonical_path": "/us/calculators/tuckpointing-mortar",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "drywall-patch-repair",
+      "name": "Drywall Repair",
+      "title": "Drywall Repair Calculator (Panels, Tape & Compound)",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/drywall-patch-repair",
+      "canonical_path": "/us/calculators/drywall-patch-repair",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "concrete-driveway-replacement",
+      "name": "Concrete Driveway",
+      "title": "Concrete Driveway Calculator (4-In/6-In & Rebar)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/concrete-driveway-replacement",
+      "canonical_path": "/us/calculators/concrete-driveway-replacement",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "hardscape-fire-pit-patio",
+      "name": "Fire Pit Patio",
+      "title": "Fire Pit Patio Calculator (Clearance & Blocks)",
+      "category": "Concrete & Masonry",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/hardscape-fire-pit-patio",
+      "canonical_path": "/us/calculators/hardscape-fire-pit-patio",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACI 318 Structural Concrete & ASTM C94 / C90 Masonry Standards",
+        "PCA Portland Cement Association Slab & Footing Mix Tables"
+      ]
+    },
+    {
+      "slug": "bathroom-remodel-cost",
+      "name": "Bathroom Remodel Cost",
+      "title": "Bathroom Remodel Cost Calculator — Tile & Scope",
+      "category": "Flooring & Tile",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/bathroom-remodel-cost",
+      "canonical_path": "/us/calculators/bathroom-remodel-cost",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "TCNA Handbook for Ceramic, Glass & Stone Tile Installation",
+        "NWFA Wood Flooring & Carpet and Rug Institute (CRI) Guidelines"
+      ]
+    },
+    {
+      "slug": "roof-replacement-cost",
+      "name": "Roof Replacement Cost",
+      "title": "Roof Replacement Cost Calculator — Squares & Tear-Off",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/roof-replacement-cost",
+      "canonical_path": "/us/calculators/roof-replacement-cost",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "hvac-replacement-cost",
+      "name": "HVAC Replacement Cost",
+      "title": "HVAC Replacement Cost Calculator — Tons & Airflow",
+      "category": "HVAC & Energy",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/hvac-replacement-cost",
+      "canonical_path": "/us/calculators/hvac-replacement-cost",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "ACCA Manual J Residential Load Calculation & ASHRAE Fundamentals",
+        "U.S. DOE Energy Saver Insulation & HVAC Sizing Guidelines"
+      ]
+    },
+    {
+      "slug": "roof-square-footage",
+      "name": "Roof Square Footage",
+      "title": "Roof Square Footage Calculator — Pitch & Squares",
+      "category": "Roofing",
+      "kind": "calculator",
+      "embed_live": true,
+      "embed_path": "/us/embed/calculators/roof-square-footage",
+      "canonical_path": "/us/calculators/roof-square-footage",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "NRCA Roofing Manual (steep-slope & low-slope assemblies)",
+        "International Residential Code (IRC) Chapter 9 Roof Assemblies"
+      ]
+    },
+    {
+      "slug": "home-maintenance-checklist",
+      "name": "Home Maintenance Checklist",
+      "title": "Home Maintenance Checklist — Seasonal Task Plan",
+      "category": "Paint & Finishes",
+      "kind": "calculator",
+      "embed_live": false,
+      "embed_path": "/us/embed/calculators/home-maintenance-checklist",
+      "canonical_path": "/us/calculators/home-maintenance-checklist",
+      "default_height": 760,
+      "height_key": "instabidsCalculatorHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "MPI Architectural Painting Specification Manual",
+        "Gypsum Association GA-216 & IRC Wall/Finish Framing Tables"
+      ]
+    },
+    {
+      "slug": "deposit-limits",
+      "name": "Contractor deposit limits by state",
+      "title": "InstaBids contractor deposit limits by state",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/deposit-limits",
+      "canonical_path": "/us/contractor-deposit-limits",
+      "default_height": 520,
+      "height_key": "instabidsDepositHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "lifespan",
+      "name": "Home component lifespan directory",
+      "title": "InstaBids home component lifespan directory",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/lifespan",
+      "canonical_path": "/us/lifespan",
+      "default_height": 560,
+      "height_key": "instabidsLifespanHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "mechanics-lien",
+      "name": "State mechanics lien guides",
+      "title": "InstaBids state mechanics lien guides",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/mechanics-lien",
+      "canonical_path": "/us/mechanics-lien",
+      "default_height": 560,
+      "height_key": "instabidsLienHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "homeowner-rights",
+      "name": "Homeowner rights statutory reference",
+      "title": "InstaBids homeowner rights statutory reference",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/homeowner-rights",
+      "canonical_path": "/us/home-job-readiness-grade",
+      "default_height": 560,
+      "height_key": "instabidsHomeownerRightsHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "contractor-rules-by-state",
+      "name": "Contractor rules by state",
+      "title": "InstaBids contractor rules by state",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/contractor-rules-by-state",
+      "canonical_path": "/us/contractor-rules-by-state",
+      "default_height": 560,
+      "height_key": "instabidsContractorRulesHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "hiring-a-contractor-rules-by-state",
+      "name": "Hiring a contractor rules by state",
+      "title": "InstaBids hiring a contractor rules by state",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/hiring-a-contractor-rules-by-state",
+      "canonical_path": "/us/hiring-a-contractor-rules-by-state",
+      "default_height": 560,
+      "height_key": "instabidsHiringRulesHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    },
+    {
+      "slug": "home-job-readiness-grade",
+      "name": "Home job readiness grade",
+      "title": "InstaBids home job readiness grade",
+      "category": "Homeowner Laws",
+      "kind": "reference",
+      "embed_live": true,
+      "embed_path": "/us/embed/home-job-readiness-grade",
+      "canonical_path": "/us/home-job-readiness-grade",
+      "default_height": 560,
+      "height_key": "instabidsGradeHeight",
+      "data_verified_at": "2026-12-26",
+      "primary_sources": [
+        "Published U.S. State Contractor & Mechanics Lien Statutes",
+        "State Consumer Protection & Home Improvement Contract Codes"
+      ]
+    }
+  ]
+}
