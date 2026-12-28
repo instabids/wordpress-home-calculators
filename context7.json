@@ -1,0 +1,10 @@
+{
+  "projectTitle": "InstaBids Home Project Calculators (WordPress Plugin)",
+  "description": "GPL-2.0-or-later WordPress Gutenberg block and shortcode plugin for embedding keyless, cookie-free home-project calculators with attribution off by default.",
+  "folders": ["blocks", "includes"],
+  "rules": [
+    "Default credit attribute to \"off\" on both Gutenberg blocks and shortcodes; optional attribution must remain neutral with rel=\"nofollow\".",
+    "Keep embeds cookie-free, keyless, and sandboxed via instabids.ai/us/embed/.",
+    "Never hardcode guessed project prices, contractor credential claims, or fabricated testimonials."
+  ]
+}
